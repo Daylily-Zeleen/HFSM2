@@ -1,7 +1,7 @@
-[infomation]
+[information]
 name = "HFSM2"
 version = "v0.0.0"
-decription = "A powerful Hierarchical Finite State Machine plugin for Godot 4.x"
+description = "A powerful Hierarchical Finite State Machine plugin for Godot 4.x"
 author = "忘忧の (Daylily Zeleen)"
 email = "daylily-zeleen@foxmail.com"
 support_link = "https://afdian.net/a/Daylily-Zeleen"
