@@ -196,15 +196,15 @@ public partial class State : RefCounted, IHFSMClass<State>
 	{
 	}
 
-	private void _enter()
+	private void _entry()
 	{
-		_Enter();
+		_Entry();
 	}
 
 	/// <summary>
-	/// Virtual func _enter() -> void
+	/// Virtual func _entry() -> void
 	/// </summary>
-	protected virtual void _Enter()
+	protected virtual void _Entry()
 	{
 	}
 
